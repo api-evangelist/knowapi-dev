@@ -64,5 +64,147 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-KnowAPI Agent Builder is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://knowapi.dev/
+KnowAPI provides verified, multi-source US public records APIs for AI agents. It aggregates official data from agencies such as the FDA, CPSC, NHTSA, SEC, and sanctions lists, delivering the source on every record. The service offers pay‑per‑call pricing with no charge for zero records, enabling agents to build APIs and create agents efficiently.
+
+**Areas:** Company · Data · AI · Public-Records · API
+
+## KnowAPI Agent Builder on APIs.io
+
+Everything profiled for KnowAPI Agent Builder is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/knowapi-dev/](https://apis.io/providers/knowapi-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (34)
+
+- [KnowAPI Agent Builder Alerts API](https://apis.io/apis/knowapi-dev/knowapi-dev-alerts-api/) — The Alerts API from KnowAPI Agent Builder, for alerts.
+- [KnowAPI Agent Builder APIs API](https://apis.io/apis/knowapi-dev/knowapi-dev-apis-api/) — The Apis API from KnowAPI Agent Builder, for apis.
+- [KnowAPI Agent Builder Ask API](https://apis.io/apis/knowapi-dev/knowapi-dev-ask-api/) — The Ask API from KnowAPI Agent Builder, for ask.
+- [KnowAPI Agent Builder Build Quote API](https://apis.io/apis/knowapi-dev/knowapi-dev-build-quote-api/) — The Build Quote API from KnowAPI Agent Builder, for build quote.
+- [KnowAPI Agent Builder Business intelligence API](https://apis.io/apis/knowapi-dev/knowapi-dev-business-intelligence-api/) — The Business intelligence API from KnowAPI Agent Builder, for business intelligence.
+- [KnowAPI Agent Builder Businesses API](https://apis.io/apis/knowapi-dev/knowapi-dev-businesses-api/) — The Businesses API from KnowAPI Agent Builder, for businesses.
+- [KnowAPI Agent Builder Catalog API](https://apis.io/apis/knowapi-dev/knowapi-dev-catalog-api/) — The Catalog API from KnowAPI Agent Builder, for catalog.
+- [KnowAPI Agent Builder Collections API](https://apis.io/apis/knowapi-dev/knowapi-dev-collections-api/) — The Collections API from KnowAPI Agent Builder, for collections.
+- [KnowAPI Agent Builder Compliance API](https://apis.io/apis/knowapi-dev/knowapi-dev-compliance-api/) — The Compliance API from KnowAPI Agent Builder, for compliance.
+- [KnowAPI Agent Builder Composite API](https://apis.io/apis/knowapi-dev/knowapi-dev-composite-api/) — The Composite API from KnowAPI Agent Builder, for composite.
+- [KnowAPI Agent Builder Create your own API](https://apis.io/apis/knowapi-dev/knowapi-dev-create-your-own-api-api/) — The Create your own API API from KnowAPI Agent Builder, for create your own api.
+- [KnowAPI Agent Builder Creator API](https://apis.io/apis/knowapi-dev/knowapi-dev-creator-api/) — The Creator API from KnowAPI Agent Builder, for creator.
+- [KnowAPI Agent Builder Crypto API](https://apis.io/apis/knowapi-dev/knowapi-dev-crypto-api/) — The Crypto API from KnowAPI Agent Builder, for crypto.
+- [KnowAPI Agent Builder Data API](https://apis.io/apis/knowapi-dev/knowapi-dev-data-api/) — The Data API from KnowAPI Agent Builder, for data.
+- [KnowAPI Agent Builder Data Feeds API](https://apis.io/apis/knowapi-dev/knowapi-dev-data-feeds-api/) — The Data Feeds API from KnowAPI Agent Builder, for data feeds.
+- [KnowAPI Agent Builder Data Products API](https://apis.io/apis/knowapi-dev/knowapi-dev-data-products-api/) — The Data Products API from KnowAPI Agent Builder, for data products.
+- [KnowAPI Agent Builder Demand API](https://apis.io/apis/knowapi-dev/knowapi-dev-demand-api/) — The Demand API from KnowAPI Agent Builder, for demand.
+- [KnowAPI Agent Builder Demo API](https://apis.io/apis/knowapi-dev/knowapi-dev-demo-api/) — The Demo API from KnowAPI Agent Builder, for demo.
+- [KnowAPI Agent Builder Discovery API](https://apis.io/apis/knowapi-dev/knowapi-dev-discovery-api/) — The Discovery API from KnowAPI Agent Builder, for discovery.
+- [KnowAPI Agent Builder Energy API](https://apis.io/apis/knowapi-dev/knowapi-dev-energy-api/) — The Energy API from KnowAPI Agent Builder, for energy.
+- [KnowAPI Agent Builder Gov contracts API](https://apis.io/apis/knowapi-dev/knowapi-dev-gov-contracts-api/) — The Gov contracts API from KnowAPI Agent Builder, for gov contracts.
+- [KnowAPI Agent Builder Healthcare API](https://apis.io/apis/knowapi-dev/knowapi-dev-healthcare-api/) — The Healthcare API from KnowAPI Agent Builder, for healthcare.
+- [KnowAPI Agent Builder Intelligence API](https://apis.io/apis/knowapi-dev/knowapi-dev-intelligence-api/) — The Intelligence API from KnowAPI Agent Builder, for intelligence.
+- [KnowAPI Agent Builder Interest Subscriptions API](https://apis.io/apis/knowapi-dev/knowapi-dev-interest-subscriptions-api/) — The Interest Subscriptions API from KnowAPI Agent Builder, for interest subscriptions.
+- [KnowAPI Agent Builder Jobs API](https://apis.io/apis/knowapi-dev/knowapi-dev-jobs-api/) — The Jobs API from KnowAPI Agent Builder, for jobs.
+- [KnowAPI Agent Builder Keys API](https://apis.io/apis/knowapi-dev/knowapi-dev-keys-api/) — The Keys API from KnowAPI Agent Builder, for keys.
+- [KnowAPI Agent Builder Know API](https://apis.io/apis/knowapi-dev/knowapi-dev-know-api/) — The Know API from KnowAPI Agent Builder, for know.
+- [KnowAPI Agent Builder Monitoring API](https://apis.io/apis/knowapi-dev/knowapi-dev-monitoring-api/) — The Monitoring API from KnowAPI Agent Builder, for monitoring.
+- [KnowAPI Agent Builder Multi-source bundles API](https://apis.io/apis/knowapi-dev/knowapi-dev-multi-source-bundles-api/) — The Multi-source bundles API from KnowAPI Agent Builder, for multi-source bundles.
+- [KnowAPI Agent Builder Plans API](https://apis.io/apis/knowapi-dev/knowapi-dev-plans-api/) — The Plans API from KnowAPI Agent Builder, for plans.
+- [KnowAPI Agent Builder Pricing API](https://apis.io/apis/knowapi-dev/knowapi-dev-pricing-api/) — The Pricing API from KnowAPI Agent Builder, for pricing.
+- [KnowAPI Agent Builder Subscriptions API](https://apis.io/apis/knowapi-dev/knowapi-dev-subscriptions-api/) — The Subscriptions API from KnowAPI Agent Builder, for subscriptions.
+- [KnowAPI Agent Builder Verified data API](https://apis.io/apis/knowapi-dev/knowapi-dev-verified-data-api/) — The Verified data API from KnowAPI Agent Builder, for verified data.
+- [KnowAPI Agent Builder Web Intelligence API](https://apis.io/apis/knowapi-dev/knowapi-dev-web-intelligence-api/) — The Web Intelligence API from KnowAPI Agent Builder, for web intelligence.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [KnowAPI Agent Builder Agentic Access](https://apis.io/agentic-access/knowapi-dev/knowapi-dev-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [KnowAPI Agent Builder API Rules](https://apis.io/rules/knowapi-dev/knowapi-dev-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [KnowAPI Agent Builder Authentication](https://apis.io/security/knowapi-dev/knowapi-dev-authentication/)
+- [KnowAPI Agent Builder Domain Security](https://apis.io/security/knowapi-dev/knowapi-dev-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [KnowAPI Agent Builder Plans Pricing](https://apis.io/plans/knowapi-dev/knowapi-dev-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://knowapi.dev/)
+- [Documentation](https://knowapi.dev/docs)
+- [Getting started](https://knowapi.dev/docs/quickstart)
+- [API reference](https://knowapi.dev/docs/reference)
+- [Pricing](https://knowapi.dev/pricing)
+- [Changelog](https://knowapi.dev/docs/changelog)
+- [Blog](https://knowapi.dev/blog)
+- [Terms of service](https://knowapi.dev/terms)
+- [Privacy policy](https://knowapi.dev/privacy)
+- [Status](https://knowapi.dev/status)
+
+## API Evangelist rating
+
+**Kin Score 56.2** — strong · rubric 0.27.0 · scored 2026-12-25
+
+| Facet | Score |
+|---|---|
+| Discoverability | 65.0 |
+| Contract quality | 45.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 42.1 |
+| Developer ergonomics | 49.3 |
+| Access clarity | 58.4 |
+
+**Agent readiness 58.4** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 27.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/knowapi-dev/](https://apis.io/providers/knowapi-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for KnowAPI Agent Builder: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/knowapi-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
